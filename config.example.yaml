@@ -1,0 +1,19 @@
+# ReviewPilot configuration
+# Copy to config.yaml and uncomment to override defaults.
+# Changes take effect on the next tool call — no server restart needed.
+
+# OpenAI model to use for reviews
+# (default: gpt-5.3-codex)
+# model: gpt-5.3-codex
+
+# Number of review passes over the diff
+# (default: 3)
+# review_passes: 3
+
+# Consolidate multi-pass findings into a deduplicated final review
+# (default: true)
+# enable_validator_pass: true
+
+# Path to ck binary for semantic context
+# (default: auto-detected ck binary from PATH, semantic context is skipped if not found)
+# ck_bin: /path/to/ck
